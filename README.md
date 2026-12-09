@@ -108,7 +108,7 @@ Run the data exploration notebook first, followed by the machine learning notebo
 
 ## Author
 
-**Smajl Demirovic**
+**Smajl/Sam Demirovic**
 
 Computer Science Major | Cybersecurity Minor
 
